@@ -12,7 +12,7 @@ Misc|combined|01_clock_photo|[01_clock_photo](Misc/combined/01_clock_photo/wp.md
 
 Misc|隐写|01_图片隐写|[01_图片隐写](Misc/隐写/01_图片隐写/wp.md)|✅ |
 
-Misc|隐写|02_音频隐写|[02_音频隐写】（Misc/隐写/02_音频隐写/wp.md)|✅ |
+Misc|隐写|02_音频隐写|[02_音频隐写]（Misc/隐写/02_音频隐写/wp.md)|✅ |
 
 
 Misc|流量分析|01_easycap|[01_eastcap](Misc/流量分析/01_easycap/wp.md)|✅ |
