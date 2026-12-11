@@ -33,7 +33,6 @@ IHDR   IEND是典型png图片标识
 
 继续用随波逐流，16进制转文件
 
-<img width="979" height="448" alt="capture_20261210003449263" src="https://github.com/user-attachments/assets/5c493b7d-791e-4ef9-86fe-6479806391ba" />
 
 得到一个加密的压缩包
 
