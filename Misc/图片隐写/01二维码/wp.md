@@ -49,7 +49,7 @@ IHDR   IEND是典型png图片标识
 
 <img width="815" height="407" alt="capture_20261210004435995" src="https://github.com/user-attachments/assets/7614dc19-16bf-41bc-bfa9-9caec5de6f55" />
 
-//注意坑点：题目有要求用flag{}保住，解出来的是CTF的头
+//注意坑点：题目有要求用flag{}包住，解出来的是CTF的头
 
 
 
