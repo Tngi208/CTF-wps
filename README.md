@@ -17,3 +17,5 @@ Misc|流量分析|01_easycap|[01_eastcap](Misc/流量分析/01_easycap/wp.md)|�
 Misc|流量分析|02_被探嗅的流量|[02_被探嗅的流量](Misc/流量分析/02_被探嗅的流量/wp.md)|✅ |
 
 Misc|流量分析|03_wireshark|[03_wireshark](Misc/流量分析/03_wireshark/wp.md)|✅ |
+
+Misc|伪加密|01_zip|[01_zip](Misc/伪加密/01_zip/wp.md)|✅ |
