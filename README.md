@@ -7,4 +7,5 @@
 类型|  考点  | 题目 |wp| 状态 |
 
  Web|请求头伪造| 01_add | [01_add](Web/请求头伪造/01_add/wp.md)  | ✅ |
+ 
 Misc|combined|01_clock_photo|[01_clock_photo](Misc/combined/01_clock_photo/wp.md)|✅ |
