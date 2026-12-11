@@ -10,4 +10,4 @@
  
 Misc|combined|01_clock_photo|[01_clock_photo](Misc/combined/01_clock_photo/wp.md)|✅ |
 
-Misc|图片隐写|01_code|[01_code](Misc/图片隐写/01_code/wo.md)|✅ |
+Misc|图片隐写|01_code|[01_code](Misc/图片隐写/01_code/wp.md)|✅ |
